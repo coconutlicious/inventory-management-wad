@@ -5,7 +5,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace InventorySystem
+namespace inventory_department.ReceiptModule_Syimil
 {
     public partial class StockReceiptForm
     {

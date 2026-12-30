@@ -5,22 +5,68 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace InventorySystem
+namespace inventory_department.ReceiptModule_Syimil
 {
-    public partial class StockReceipts
+    public partial class StockReceiptForm
     {
-        protected global::System.Web.UI.WebControls.Panel pnlFilter;
+        protected global::System.Web.UI.WebControls.Literal litTitle;
 
-        protected global::System.Web.UI.WebControls.TextBox txtSearch;
+        protected global::System.Web.UI.WebControls.ValidationSummary vsReceipt;
 
-        protected global::System.Web.UI.WebControls.TextBox txtFrom;
+        protected global::System.Web.UI.WebControls.Panel pnlForm;
 
-        protected global::System.Web.UI.WebControls.TextBox txtTo;
+        protected global::System.Web.UI.WebControls.TextBox txtNumber;
 
-        protected global::System.Web.UI.WebControls.Button btnApply;
+        protected global::System.Web.UI.WebControls.DropDownList ddlOrder;
 
-        protected global::System.Web.UI.WebControls.CompareValidator cvDates;
+        protected global::System.Web.UI.WebControls.RequiredFieldValidator rfvOrder;
 
-        protected global::System.Web.UI.WebControls.GridView gvReceipts;
+        protected global::System.Web.UI.WebControls.TextBox txtDate;
+
+        protected global::System.Web.UI.WebControls.RequiredFieldValidator rfvDate;
+
+        protected global::System.Web.UI.WebControls.CustomValidator cvDate;
+
+        protected global::System.Web.UI.WebControls.TextBox txtNote;
+
+        protected global::System.Web.UI.WebControls.RequiredFieldValidator rfvNote;
+
+        protected global::System.Web.UI.WebControls.RegularExpressionValidator revNote;
+
+        protected global::System.Web.UI.WebControls.TextBox txtReceived;
+
+        protected global::System.Web.UI.WebControls.RequiredFieldValidator rfvReceived;
+
+        protected global::System.Web.UI.WebControls.RangeValidator rvReceived;
+
+        protected global::System.Web.UI.WebControls.TextBox txtDamaged;
+
+        protected global::System.Web.UI.WebControls.RequiredFieldValidator rfvDamaged;
+
+        protected global::System.Web.UI.WebControls.RangeValidator rvDamaged;
+
+        protected global::System.Web.UI.WebControls.CompareValidator cmpDamaged;
+
+        protected global::System.Web.UI.WebControls.TextBox txtReceivedBy;
+
+        protected global::System.Web.UI.WebControls.TextBox txtRemarks;
+
+        protected global::System.Web.UI.WebControls.Button btnSave;
+
+        protected global::System.Web.UI.UpdatePanel upCalc;
+
+        protected global::System.Web.UI.WebControls.Label lblRemaining;
+
+        protected global::System.Web.UI.WebControls.Label lblReceived;
+
+        protected global::System.Web.UI.WebControls.Label lblDamaged;
+
+        protected global::System.Web.UI.WebControls.Label lblAccepted;
+
+        protected global::System.Web.UI.WebControls.Label lblRate;
+
+        protected global::System.Web.UI.WebControls.Label lblCost;
+
+        protected global::System.Web.UI.WebControls.Label lblProgress;
     }
 }

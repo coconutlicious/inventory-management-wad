@@ -1,8 +1,7 @@
 ﻿<%@ Page Title="Stock Receipt | STOk Mart" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="StockReceiptForm.aspx.cs" Inherits="InventorySystem.StockReceiptForm" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="MainContent" runat="server">
-    <h1>
-        <asp:Literal ID="litTitle" runat="server" Text="Receive stock" /></h1>
+    <h1><asp:Literal ID="litTitle" runat="server" Text="Receive stock" /></h1>
     <p class="text-secondary">Module 2 by [MEMBER NAME]</p>
     <asp:ValidationSummary ID="vsReceipt" runat="server" HeaderText="Please fix the following:" CssClass="alert alert-danger" />
 
@@ -61,7 +60,7 @@
             </asp:Panel>
         </div>
 
-        <%-- Calculation. Only this panel refreshes when a number changes. --%>
+        
         <div class="col-xl-5">
             <asp:UpdatePanel ID="upCalc" runat="server" UpdateMode="Conditional">
                 <ContentTemplate>

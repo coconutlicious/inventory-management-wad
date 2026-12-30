@@ -9,7 +9,7 @@
         <a class="btn btn-stok" href="StockReceiptForm.aspx">Receive stock</a>
     </div>
 
-    <%-- Search and filters --%>
+   
     <asp:Panel ID="pnlFilter" runat="server" CssClass="row g-3 align-items-end mb-3" DefaultButton="btnApply">
         <div class="col-md-5">
             <asp:Label runat="server" AssociatedControlID="txtSearch" CssClass="form-label">Search</asp:Label>
@@ -31,7 +31,7 @@
         </div>
     </asp:Panel>
 
-    <%-- List of receipts. Click a column heading to sort. --%>
+ 
     <div class="card table-responsive">
         <asp:GridView ID="gvReceipts" runat="server" CssClass="table" GridLines="None" AutoGenerateColumns="False" DataKeyNames="ReceiptID"
             AllowSorting="True" OnSorting="gvReceipts_Sorting" AllowPaging="True" PageSize="10" OnPageIndexChanging="gvReceipts_PageIndexChanging"
