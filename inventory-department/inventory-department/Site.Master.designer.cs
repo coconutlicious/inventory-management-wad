@@ -1,4 +1,4 @@
-﻿/namespace inventory_department
+﻿namespace inventory_department
 {
     public partial class SiteMaster
     {
