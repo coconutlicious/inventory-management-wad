@@ -1,0 +1,48 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="inventory_department.SiteMaster" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>STOk Mart</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&amp;family=Barlow+Condensed:wght@600;700&amp;display=swap" rel="stylesheet" />
+    <link href="~/Content/stok.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server" />
+        <div class="d-lg-flex">
+            <nav class="navbar navbar-expand-lg navbar-dark sidebar" aria-label="Main menu">
+                <span class="brand">STO<span>k</span> Mart</span>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <div class="navbar-nav">
+                        <a id="lnkDashboard" runat="server" href="~/Dashboard.aspx">Dashboard</a>
+                        <a id="lnkItems" runat="server" href="~/ItemModule-alysa/StockItems.aspx">Stock Items</a>
+                        <a id="lnkReceipts" runat="server" href="~/ReceiptModule_Syimil/StockReceipt.aspx">Stock Receipts</a>
+                        <a id="lnkIssues" runat="server" href="~/IssueModule-aleeya/StockIssues.aspx">Stock Issues</a>
+                        <a id="lnkOrders" runat="server" href="~/OrderModule-tima/PurchaseOrders.aspx">Purchase Orders</a>
+                        <a id="lnkReport" runat="server" href="~/LowStockReport.aspx">Low-Stock Report</a>
+                    </div>
+                    <div class="user">
+                        <asp:Label ID="lblUser" runat="server" CssClass="d-block fw-semibold" />
+                        <small class="d-block">Administrator</small>
+                        <asp:LinkButton ID="btnLogout" runat="server" CausesValidation="false" OnClick="btnLogout_Click">Log out</asp:LinkButton>
+                    </div>
+                </div>
+            </nav>
+
+            <main class="flex-grow-1 p-3 p-lg-4">
+                <asp:Label ID="lblMessage" runat="server" EnableViewState="false" Visible="false" role="status" />
+                <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+            </main>
+        </div>
+    </form>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
