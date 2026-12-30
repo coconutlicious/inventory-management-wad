@@ -1,4 +1,4 @@
-﻿<%@ Page Title="Stock Receipts | STOk Mart" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="StockReceipts.aspx.cs" Inherits="InventorySystem.StockReceipts" %>
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="StockReceiptForm.aspx.cs" Inherits="inventory_department.StockReceiptForm" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="MainContent" runat="server">
     <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-3">

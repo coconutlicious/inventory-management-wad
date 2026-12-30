@@ -1,4 +1,4 @@
-﻿<%@ Page Title="Stock Receipt | STOk Mart" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="StockReceiptForm.aspx.cs" Inherits="InventorySystem.StockReceiptForm" %>
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="StockReceipt.aspx.cs" Inherits="inventory_department.StockReceipt" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="MainContent" runat="server">
     <h1><asp:Literal ID="litTitle" runat="server" Text="Receive stock" /></h1>
