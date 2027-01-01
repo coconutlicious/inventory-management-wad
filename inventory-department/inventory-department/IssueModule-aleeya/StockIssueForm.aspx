@@ -1,4 +1,5 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="StockIssueForm.aspx.cs" Inherits="inventory_department.IssueModule_aleeya.StockIssueForm" %>
+﻿<%@ Page Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="StockIssueForm.aspx.cs" Inherits="inventory_department.IssueModule_aleeya.StockIssueForm" %>
+
 <asp:Content ID="Content1" ContentPlaceHolderID="MainContent" runat="server">
     <h1><asp:Literal ID="litTitle" runat="server" Text="Issue stock" /></h1>
     <p class="text-secondary">Module 3 by [MEMBER NAME]</p>

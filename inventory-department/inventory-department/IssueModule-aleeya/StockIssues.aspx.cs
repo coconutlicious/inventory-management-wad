@@ -1,5 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Data;
+using System.Data.SqlClient;
 using System.Linq;
 using System.Web;
 using System.Web.UI;
@@ -7,7 +9,7 @@ using System.Web.UI.WebControls;
 
 namespace inventory_department.IssueModule_aleeya
 {
-    public partial class StockIssues : System.Web.UI.Page
+    public partial class StockIssues : Page
     {
         // The centre's other departments. The issue form uses this list too.
         public static readonly string[] Departments =

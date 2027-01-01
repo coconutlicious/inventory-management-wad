@@ -1,5 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Data;
+using System.Data.SqlClient;
 using System.Linq;
 using System.Web;
 using System.Web.UI;
@@ -7,7 +9,7 @@ using System.Web.UI.WebControls;
 
 namespace inventory_department.IssueModule_aleeya
 {
-    public partial class StockIssueForm : System.Web.UI.Page
+    public partial class StockIssueForm : Page
     {
         // IssueId 0 means a new issue. The other two remember the record before editing.
         private int IssueId { get { return (int)(ViewState["IssueId"] ?? 0); } set { ViewState["IssueId"] = value; } }

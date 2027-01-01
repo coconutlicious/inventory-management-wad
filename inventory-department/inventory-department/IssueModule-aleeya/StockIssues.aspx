@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="StockIssues.aspx.cs" Inherits="inventory_department.IssueModule_aleeya.StockIssues" %>
+﻿<%@ Page Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="StockIssues.aspx.cs" Inherits="inventory_department.IssueModule_aleeya.StockIssues" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="MainContent" runat="server">
     <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-3">
@@ -62,3 +62,4 @@
     </div>
     <p class="hint mt-3">Stock used = quantity issued ÷ balance before the issue × 100</p>
 </asp:Content>
+
