@@ -7,8 +7,8 @@
             <asp:Label ID="lblToday" runat="server" CssClass="text-secondary" />
         </div>
         <div class="d-flex gap-2">
-            <a class="btn btn-plain" href="ReceiptModule_Syimil/StockReceiptForm.aspx">Receive stock</a>
-            <a class="btn btn-stok" href="IssueModule-aleeya/StockIssueForm.aspx">Issue stock</a>
+            <a class="btn btn-plain" href="StockReceiptForm.aspx">Receive stock</a>
+            <a class="btn btn-stok" href="StockIssueForm.aspx">Issue stock</a>
         </div>
     </div>
 

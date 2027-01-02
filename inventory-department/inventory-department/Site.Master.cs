@@ -29,10 +29,10 @@ namespace inventory_department
             lblUser.Text = Server.HtmlEncode(Session["FullName"].ToString());
 
             SetLink(lnkDashboard, "~/Dashboard.aspx");
-            SetLink(lnkItems, "~/ItemModule-alysa/");
-            SetLink(lnkReceipts, "~/ReceiptModule_Syimil/");
-            SetLink(lnkIssues, "~/IssueModule-aleeya/");
-            SetLink(lnkOrders, "~/OrderModule-tima/");
+            SetLink(lnkItems, "~/StockItem");
+            SetLink(lnkReceipts, "~/StockReceipt");
+            SetLink(lnkIssues, "~/StockIssue");
+            SetLink(lnkOrders, "~/PurchaseOrder");
             SetLink(lnkReport, "~/LowStockReport.aspx");
 
             // A form saves its message in Session, then the list page shows it once

@@ -1,10 +1,10 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="StockItems.aspx.cs" Inherits="inventory_department.ItemModule___alysa.StockItems" %>
+﻿<%@ Page Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="StockItems.aspx.cs" Inherits="inventory_department.ItemModule___alysa.StockItems" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="MainContent" runat="server">
     <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-3">
         <div>
             <h1>Stock Items</h1>
-            <span class="text-secondary">Module 1 by [MEMBER NAME]</span>
+            <span class="text-secondary">Module 1 by Alysa</span>
         </div>
         <a class="btn btn-stok" href="StockItemForm.aspx">Add item</a>
     </div>
@@ -57,7 +57,7 @@
                 <asp:BoundField DataField="ReorderLevel" HeaderText="Reorder at" SortExpression="ReorderLevel" HeaderStyle-CssClass="num" ItemStyle-CssClass="num" />
                 <asp:BoundField DataField="StockValue" HeaderText="Value (RM)" SortExpression="StockValue" DataFormatString="{0:N2}" HeaderStyle-CssClass="num" ItemStyle-CssClass="num" FooterStyle-CssClass="num" />
                 <asp:TemplateField HeaderText="Status" SortExpression="StockStatus">
-                    <itemtemplate><span class='<%# InventorySystem.Db.BadgeClass(Eval("StockStatus").ToString()) %>'><%#: Eval("StockStatus") %></span></itemtemplate>
+                    <itemtemplate><span class='<%# inventory_department.Db.BadgeClass(Eval("StockStatus").ToString()) %>'><%#: Eval("StockStatus") %></span></itemtemplate>
                 </asp:TemplateField>
                 <asp:TemplateField HeaderText="Actions">
                     <itemtemplate>

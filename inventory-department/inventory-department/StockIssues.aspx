@@ -4,7 +4,7 @@
     <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-3">
         <div>
             <h1>Stock Issues</h1>
-            <span class="text-secondary">Module 3 by [MEMBER NAME]</span>
+            <span class="text-secondary">Module 3 by Aleeya</span>
         </div>
         <a class="btn btn-stok" href="StockIssueForm.aspx">Issue stock</a>
     </div>

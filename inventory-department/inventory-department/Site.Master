@@ -23,10 +23,10 @@
                 <div class="collapse navbar-collapse" id="menu">
                     <div class="navbar-nav">
                         <a id="lnkDashboard" runat="server" href="~/Dashboard.aspx">Dashboard</a>
-                        <a id="lnkItems" runat="server" href="~/ItemModule-alysa/StockItems.aspx">Stock Items</a>
-                        <a id="lnkReceipts" runat="server" href="~/ReceiptModule_Syimil/StockReceipt.aspx">Stock Receipts</a>
-                        <a id="lnkIssues" runat="server" href="~/IssueModule-aleeya/StockIssues.aspx">Stock Issues</a>
-                        <a id="lnkOrders" runat="server" href="~/OrderModule-tima/PurchaseOrders.aspx">Purchase Orders</a>
+                        <a id="lnkItems" runat="server" href="~/StockItems.aspx">Stock Items</a>
+                        <a id="lnkReceipts" runat="server" href="~/StockReceipt.aspx">Stock Receipts</a>
+                        <a id="lnkIssues" runat="server" href="~/StockIssues.aspx">Stock Issues</a>
+                        <a id="lnkOrders" runat="server" href="~/PurchaseOrders.aspx">Purchase Orders</a>
                         <a id="lnkReport" runat="server" href="~/LowStockReport.aspx">Low-Stock Report</a>
                     </div>
                     <div class="user">

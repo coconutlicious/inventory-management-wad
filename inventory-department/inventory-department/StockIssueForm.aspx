@@ -2,7 +2,7 @@
 
 <asp:Content ID="Content1" ContentPlaceHolderID="MainContent" runat="server">
     <h1><asp:Literal ID="litTitle" runat="server" Text="Issue stock" /></h1>
-    <p class="text-secondary">Module 3 by [MEMBER NAME]</p>
+    <p class="text-secondary">Module 3 by Aleeya</p>
     <asp:ValidationSummary ID="vsIssue" runat="server" HeaderText="Please fix the following:" CssClass="alert alert-danger" />
 
     <div class="row g-4 align-items-start">

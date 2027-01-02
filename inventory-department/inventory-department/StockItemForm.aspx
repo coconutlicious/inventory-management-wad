@@ -1,9 +1,9 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="StockItemForm.aspx.cs" Inherits="inventory_department.ItemModule___alysa.StockItemForm" %>
+﻿<%@ Page Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="StockItemForm.aspx.cs" Inherits="inventory_department.ItemModule___alysa.StockItemForm" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="MainContent" runat="server">
     <h1>
         <asp:Literal ID="litTitle" runat="server" Text="Add stock item" /></h1>
-    <p class="text-secondary">Module 1 by [MEMBER NAME]</p>
+    <p class="text-secondary">Module 1 by Alysa</p>
     <asp:ValidationSummary ID="vsItem" runat="server" HeaderText="Please fix the following:" CssClass="alert alert-danger" />
 
     <div class="row g-4 align-items-start">

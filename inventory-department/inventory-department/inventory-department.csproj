@@ -59,6 +59,74 @@
     <Reference Include="System.EnterpriseServices" />
   </ItemGroup>
   <ItemGroup>
+    <Content Include="StockItemForm.aspx" />
+    <Content Include="StockItems.aspx" />
+    <Content Include="StockReceipt.aspx" />
+    <Content Include="StockReceiptForm.aspx" />
+    <Content Include="StockIssueForm.aspx" />
+    <Content Include="StockIssues.aspx" />
+    <Content Include="PurchaseOrderForm.aspx" />
+    <Content Include="PurchaseOrders.aspx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="StockItemForm.aspx.cs">
+      <DependentUpon>StockItemForm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockItemForm.aspx.designer.cs">
+      <DependentUpon>StockItemForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockItems.aspx.cs">
+      <DependentUpon>StockItems.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockItems.aspx.designer.cs">
+      <DependentUpon>StockItems.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockReceipt.aspx.cs">
+      <DependentUpon>StockReceipt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockReceipt.aspx.designer.cs">
+      <DependentUpon>StockReceipt.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockReceiptForm.aspx.cs">
+      <DependentUpon>StockReceiptForm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockReceiptForm.aspx.designer.cs">
+      <DependentUpon>StockReceiptForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockIssueForm.aspx.cs">
+      <DependentUpon>StockIssueForm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockIssueForm.aspx.designer.cs">
+      <DependentUpon>StockIssueForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockIssues.aspx.cs">
+      <DependentUpon>StockIssues.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockIssues.aspx.designer.cs">
+      <DependentUpon>StockIssues.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PurchaseOrderForm.aspx.cs">
+      <DependentUpon>PurchaseOrderForm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PurchaseOrderForm.aspx.designer.cs">
+      <DependentUpon>PurchaseOrderForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PurchaseOrders.aspx.cs">
+      <DependentUpon>PurchaseOrders.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PurchaseOrders.aspx.designer.cs">
+      <DependentUpon>PurchaseOrders.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
     <Content Include="App_Data\Database.sql" />
     <Content Include="Content\stok.css" />
     <Content Include="Dashboard.aspx" />
@@ -113,13 +181,6 @@
     <None Include="Web.Release.config">
       <DependentUpon>Web.config</DependentUpon>
     </None>
-  </ItemGroup>
-  <ItemGroup>
-    <Folder Include="IssueModule-aleeya\" />
-    <Folder Include="ItemModule-alysa\" />
-    <Folder Include="Models\" />
-    <Folder Include="OrderModule-tima\" />
-    <Folder Include="ReceiptModule-syimil\" />
   </ItemGroup>
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>

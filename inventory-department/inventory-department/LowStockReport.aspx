@@ -50,7 +50,7 @@
                 <asp:TemplateField HeaderText="Action" HeaderStyle-CssClass="no-print" ItemStyle-CssClass="no-print" FooterStyle-CssClass="no-print">
                     <ItemTemplate>
                         <asp:HyperLink ID="lnkOrder" runat="server" CssClass="link-edit" Text="Create order" Visible='<%# Convert.ToInt32(Eval("Suggested")) > 0 %>'
-                            NavigateUrl='<%# "~/OrderModule-tima/PurchaseOrderForm.aspx?item=" + Eval("ItemID") + "&quantity=" + Eval("Suggested") %>' />
+                            NavigateUrl='<%# "~/PurchaseOrderForm.aspx?item=" + Eval("ItemID") + "&quantity=" + Eval("Suggested") %>' />
                         <asp:Label ID="lblEnough" runat="server" CssClass="hint" Text="Enough on order" Visible='<%# Convert.ToInt32(Eval("Suggested")) == 0 %>' />
                     </ItemTemplate>
                 </asp:TemplateField>

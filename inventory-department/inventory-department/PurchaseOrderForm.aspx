@@ -1,9 +1,9 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="PurchaseOrderForm.aspx.cs" Inherits="inventory_department.OrderModule___tima.PurchaseOrderForm" %>
+﻿<%@ Page Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="PurchaseOrderForm.aspx.cs" Inherits="inventory_department.OrderModule___tima.PurchaseOrderForm" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="MainContent" runat="server">
     <h1>
         <asp:Literal ID="litTitle" runat="server" Text="New purchase order" /></h1>
-    <p class="text-secondary">Module 4 by [MEMBER NAME]</p>
+    <p class="text-secondary">Module 4 by Tima</p>
     <asp:ValidationSummary ID="vsOrder" runat="server" HeaderText="Please fix the following:" CssClass="alert alert-danger" />
 
     <div class="row g-4 align-items-start">
